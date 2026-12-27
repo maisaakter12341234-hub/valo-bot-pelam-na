@@ -8,7 +8,7 @@ module.exports = {
     name: "help",
     aliases: ["menu", "commands"],
     version: "2.0.0",
-    author: "NirZon",
+    author: "Nadu",
     shortDescription: "Show all commands smartly",
     longDescription: "Show all commands in stylish UI",
     category: "system",
@@ -39,7 +39,7 @@ module.exports = {
       });
 
     const cleanCategoryName = text =>
-      text ? String(text).toLowerCase() : "others";
+      text ? String(text).toLowerCase() : "others"; 
 
     // Individual command information
     if (args[0]) {
@@ -59,6 +59,7 @@ module.exports = {
 `╭━━━〔 ❌ COMMAND NOT FOUND 〕━━━╮
 ┃ ✦ Command : ${fancyFont(cmdName)}
 ┃ ✦ Try     : ${prefix}help
+┃ ✦ Bot     : —͞ɴᴀᴅᴜ x ʙᴏᴛ→🐬
 ╰━━━━━━━━━━━━━━━━━━━━━━╯`
         );
       }
@@ -152,10 +153,10 @@ module.exports = {
 ┃ ✦ 🔒 = Admin Only
 ┃ ✦ 🌐 = Everyone
 ┃ ✦ Use: ${prefix}help [command]
-┃ ✦ Owner: 𝗡𝗜𝗥𝗭𝗢𝗡
+┃ ✦ Owner: 𝗡𝗔𝗗𝗜𝗠
 ╰━━━━━━━━━━━━━━━━━━━━━━╯
 
-✦ ━━━━━ 𝗡𝗜𝗥𝗭𝗢𝗡 𝗕𝗢𝗧 ━━━━━ ✦`;
+✦ ━━━━━ 𝗡𝗔𝗗𝗨 𝗫 𝗕𝗢𝗧 ━━━━━ ✦`;
 
     // Random GIF
     const gifURLs = [

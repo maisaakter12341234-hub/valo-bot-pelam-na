@@ -80,7 +80,7 @@ module.exports = {
         "⚙️ Bot Prefix: {prefix}\n\n" +
         "✨ Thanks for adding me!\n" +
         "Type {prefix}help to see my commands.\n\n" +
-        "💜 Powered By NirZon"
+        "💜 Powered By Nadim"
     }
   },
 
@@ -491,7 +491,7 @@ async function createWelcomeCard({
   footerGrad.addColorStop(0.55, "#d8b4fe");
   footerGrad.addColorStop(1, C.pink);
   ctx.fillStyle = footerGrad;
-  ctx.fillText("Powered By NirZon", x + rightW / 2, 755);
+  ctx.fillText("Powered By Nadim", x + rightW / 2, 755);
 
   ctx.textAlign = "right";
   ctx.font = `italic 25px ${SCRIPT}`;
